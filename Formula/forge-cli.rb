@@ -1,23 +1,23 @@
 class ForgeCli < Formula
   desc "LiteForge CLI for AI development (forge)"
   homepage "https://github.com/seanpoyner/liteforge"
-  version "0.2.4"
+  version "0.2.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/seanpoyner/liteforge/releases/download/v0.2.4/forge-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "44007f26e917c456b0feef1f574c800f9801ebb69bb6cf5dbadecdc047f8304d"
+      url "https://github.com/seanpoyner/liteforge/releases/download/v0.2.5/forge-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "10fe7b328c79e7d584a83340a868a92aa02dead7be29270ba8cb73afbeffdd0d"
     end
     on_intel do
-      url "https://github.com/seanpoyner/liteforge/releases/download/v0.2.4/forge-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "b9f63531b92e561dc878938434b1a941c0ec11567d1655f8fe1dd10d8951593f"
+      url "https://github.com/seanpoyner/liteforge/releases/download/v0.2.5/forge-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "fed0e61d0281752f089dcd5b461362f4f77730edb9cd918b9ad3085d0edeeafe"
     end
   end
 
   on_linux do
-    url "https://github.com/seanpoyner/liteforge/releases/download/v0.2.4/forge-cli-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "76468c8a75b70657e0a4d3d499f111c10f30aee52e82577fb918cb5b6ff982dd"
+    url "https://github.com/seanpoyner/liteforge/releases/download/v0.2.5/forge-cli-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "dd32e4255b7797a74e0599960b15702807f5fc615af80bb990b03454308cdd47"
   end
 
   def install
